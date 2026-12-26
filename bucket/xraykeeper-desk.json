@@ -1,0 +1,19 @@
+{
+    "version": "0.15.0",
+    "description": "Console for your own Xray servers",
+    "homepage": "https://github.com/agentram/xraykeeper-desk",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/agentram/xraykeeper-desk/releases/download/0.15.0/xraykeeper-desk-windows-amd64.zip",
+            "hash": "c86c5f521c2d21a0506f2346e239062448072d13facc4669eb18a033b4e4e0e3"
+        }
+    },
+    "extract_dir": "xraykeeper-desk",
+    "shortcuts": [
+        [
+            "xraykeeper-desk.exe",
+            "XrayKeeper Desk"
+        ]
+    ]
+}
