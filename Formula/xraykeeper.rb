@@ -5,23 +5,23 @@ class Xraykeeper < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/agentram/xraykeeper/releases/download/2.2.0/xraykeeper-macos-arm64.tar.gz"
-      sha256 "8ff4b4e91690c32d315613e04beec4789cd222f86cb2c4c6c0cc6b1da87e858e"
+      url "https://github.com/agentram/xraykeeper/releases/download/2.3.0/xraykeeper-macos-arm64.tar.gz"
+      sha256 "5abda57137e99afa0947d8db25fce787cf14f8b1e6250edb64e47a41bcf42131"
     end
     on_intel do
-      url "https://github.com/agentram/xraykeeper/releases/download/2.2.0/xraykeeper-macos-amd64.tar.gz"
-      sha256 "3d8446e422b1b60c11fe13bdd0b371e482af5fa7795c9226cf45426a954133d3"
+      url "https://github.com/agentram/xraykeeper/releases/download/2.3.0/xraykeeper-macos-amd64.tar.gz"
+      sha256 "de96ebfbe43e73d94ea99be900776b9f15759bf0e651eca57cb28ccd89c25183"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/agentram/xraykeeper/releases/download/2.2.0/xraykeeper-linux-arm64.tar.gz"
-      sha256 "d1754315d5513f96959815001db5bced6b92e473399b426bcd89e5f57fc63085"
+      url "https://github.com/agentram/xraykeeper/releases/download/2.3.0/xraykeeper-linux-arm64.tar.gz"
+      sha256 "321212ae35fe7cfe50eaae437831953aa8910a9f22d3af7269a0745d37e89156"
     end
     on_intel do
-      url "https://github.com/agentram/xraykeeper/releases/download/2.2.0/xraykeeper-linux-amd64.tar.gz"
-      sha256 "74e8e19413087545922dcdcccfee40b10360e04b8014b8f8ed68afd5347d0c75"
+      url "https://github.com/agentram/xraykeeper/releases/download/2.3.0/xraykeeper-linux-amd64.tar.gz"
+      sha256 "2173570df86aacb7bf80f54b29b1fa0fac5149a6c806a904f4c589595d9627b9"
     end
   end
 
