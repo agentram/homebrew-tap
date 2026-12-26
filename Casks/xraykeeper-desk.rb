@@ -1,9 +1,9 @@
 cask "xraykeeper-desk" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.15.0"
-  sha256 arm:   "14dd221f67680a0f5a1c9cfedccb2202e9ebad59a7e11739231eab859f0e8597",
-         intel: "32c19dc2d5174ef4f284877af1136013ed0e02d0d9a40fa1d28c4e30ecd5347b"
+  version "0.16.0"
+  sha256 arm:   "99710c74399ee2df5fc9097f3865b903d02bb6c5a79da933a4b854e44a7acba2",
+         intel: "a6b7cb4ed07bbf35966ec39d3b641cc10b79946ee90a5bd7df17921279e343ae"
 
   url "https://github.com/agentram/xraykeeper-desk/releases/download/#{version}/xraykeeper-desk-macos-#{arch}.tar.gz"
   name "XrayKeeper Desk"
