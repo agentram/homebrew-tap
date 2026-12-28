@@ -1,12 +1,12 @@
 {
-    "version": "2.4.0",
+    "version": "2.6.0",
     "description": "Manage your own Xray servers over SSH, without a web panel",
     "homepage": "https://github.com/agentram/xraykeeper",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/agentram/xraykeeper/releases/download/2.4.0/xraykeeper-windows-amd64.zip",
-            "hash": "639caf3c9aa61102a68b925632261a2b32eb05fc3460c1cf924da26237fc2920"
+            "url": "https://github.com/agentram/xraykeeper/releases/download/2.6.0/xraykeeper-windows-amd64.zip",
+            "hash": "3891f4ea72bc144d85cc3af5bc60be79a73e9007df7988f40a6804318e976ab6"
         }
     },
     "bin": "xraykeeper.exe"
